@@ -216,4 +216,32 @@
     <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://scena.uz/instrumenty/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/instrumenty/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/cholgular/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/cholgular/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/instrumenty/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/cholgular/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/repeticionnaya-baza/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repeticionnaya-baza/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/repetitsiya-bazasi/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/repetitsiya-bazasi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repeticionnaya-baza/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/repetitsiya-bazasi/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
